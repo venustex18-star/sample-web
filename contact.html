@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact TechNova | Get in Touch</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <meta name="description" content="Contact TechNova to discuss web development, digital technology and innovative ideas.">
+
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://www.technova.example/contact.html">
+
+    <meta name="author" content="TechNova">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact TechNova">
+    <meta property="og:description" content="Get in touch with TechNova.">
+    <meta property="og:url" content="https://www.technova.example/contact.html">
+    <meta property="og:image" content="https://www.technova.example/images/technova-og.jpg">
+
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ContactPage Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        "name": "Contact TechNova",
+        "description": "Contact the TechNova organization.",
+        "url": "https://www.technova.example/contact.html",
+        "mainEntity": {
+            "@type": "Organization",
+            "name": "TechNova",
+            "url": "https://www.technova.example/"
+        }
+    }
+    </script>
+
+    <!-- Breadcrumb Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.technova.example/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Contact",
+                "item": "https://www.technova.example/contact.html"
+            }
+        ]
+    }
+    </script>
+
+</head>
+
+<body>
+
+<header>
+
+    <a href="index.html" class="logo">TechNova</a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+
+</header>
+
+<main>
+
+    <section class="page-banner">
+        <h1>Contact Us</h1>
+        <p>Have an idea? Let's connect and explore it.</p>
+    </section>
+
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Contact</span>
+    </nav>
+
+    <section class="content">
+
+        <h2>Get in Touch With TechNova</h2>
+
+        <p>
+            Send us your questions, suggestions or
+            technology-related ideas.
+        </p>
+
+        <form class="contact-form" action="#" method="get">
+
+            <label for="name">Full Name</label>
+
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                autocomplete="name"
+                required
+            >
+
+            <label for="email">Email Address</label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                autocomplete="email"
+                required
+            >
+
+            <label for="subject">Subject</label>
+
+            <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Enter subject"
+                required
+            >
+
+            <label for="message">Your Message</label>
+
+            <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Write your message"
+                required
+            ></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 TechNova. All rights reserved.</p>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+</footer>
+
+</body>
+</html>
