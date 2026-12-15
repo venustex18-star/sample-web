@@ -4,19 +4,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
     <url>
-        <loc>https://www.technova.example/</loc>
+        <loc>https://sample-web-production-db1fe150.up.railway.app/index.html</loc>
         <changefreq>monthly</changefreq>
         <priority>1.0</priority>
     </url>
 
     <url>
-        <loc>https://www.technova.example/about.html</loc>
+        <loc>https://sample-web-production-db1fe150.up.railway.app/about.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://www.technova.example/contact.html</loc>
+        <loc>https://sample-web-production-db1fe150.up.railway.app/contact.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
